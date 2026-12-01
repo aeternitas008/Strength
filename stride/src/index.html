@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#35634c" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Stride — посильный план движения, питания и заботы о себе."
+    />
+    <title>Stride — в своём ритме</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg
+      class="icon-sprite"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <symbol id="section-today" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+          />
+        </symbol>
+        <symbol id="section-plan" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="3" />
+          <path d="M7 3v4m10-4v4M3 11h18M7.5 15h2m5 0h2m-9 3h2" />
+        </symbol>
+        <symbol id="section-movement" viewBox="0 0 24 24">
+          <path
+            d="m8 8 8 8M4.5 10.5l6-6m3 15 6-6M3 9l6-6m6 18 6-6M5 11 3 9m8-4L9 3m4 16 2 2m4-8 2 2"
+          />
+        </symbol>
+        <symbol id="section-nutrition" viewBox="0 0 24 24">
+          <path d="M3 12h18a9 9 0 0 1-18 0Zm4 9h10M8 3v4m4-5v5m4-4v4" />
+        </symbol>
+        <symbol id="section-mindfulness" viewBox="0 0 24 24">
+          <path d="M12 4c-4 3-5 6-3 9l3 3 3-3c2-3 1-6-3-9Z" />
+          <path
+            d="M8 9 3 8c0 6 3 10 9 11 6-1 9-5 9-11l-5 1M5 20c4 2 10 2 14 0"
+          />
+        </symbol>
+        <symbol id="section-progress" viewBox="0 0 24 24">
+          <path d="M4 3v17h17M8 15l4-4 4 2 5-7m-5 0h5v5" />
+        </symbol>
+        <symbol id="section-library" viewBox="0 0 24 24">
+          <path
+            d="M12 5C9 3 6 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15M6 8h3m-3 4h3m6-4h3m-3 4h3"
+          />
+        </symbol>
+        <symbol id="section-settings" viewBox="0 0 24 24">
+          <path
+            d="m9.3 3-.5 2-1.7 1-2-.6L2.5 10l1.6 1.4v2L2.5 15l2.6 4.5 2-.6 1.7 1 .5 2h5.4l.5-2 1.7-1 2 .6 2.6-4.5-1.6-1.6v-2l1.6-1.4-2.6-4.6-2 .6-1.7-1-.5-2Z"
+          />
+          <circle cx="12" cy="12.5" r="3" />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#content">К содержимому</a>
+    <aside>
+      <a class="brand" href="#today"
+        >✳ <span>stride<span class="dot">.</span></span></a
+      >
+      <div class="workspace">
+        <span class="avatar">S</span>
+        <div>Ваш личный ритм<small>Шаг за шагом</small></div>
+      </div>
+      <nav aria-label="Основная навигация">
+        <a href="#today"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-today"></use></svg
+          ><span>Сегодня</span></a
+        ><a href="#plan"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-plan"></use></svg
+          ><span>Мой план</span></a
+        ><a href="#movement"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-movement"></use></svg
+          ><span>Движение</span></a
+        ><a href="#nutrition"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-nutrition"></use></svg
+          ><span>Питание</span></a
+        ><a href="#mindfulness"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-mindfulness"></use></svg
+          ><span>Пауза</span></a
+        ><a href="#progress"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-progress"></use></svg
+          ><span>Прогресс</span></a
+        ><a href="#library"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-library"></use></svg
+          ><span>Библиотека</span></a
+        ><a href="#settings"
+          ><svg
+            class="section-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#section-settings"></use></svg
+          ><span>Настройки</span></a
+        >
+      </nav>
+      <small id="account">Проверяем аккаунт…</small>
+      <div class="side-bottom">
+        <b>Маленькие шаги тоже считаются.</b>
+        <p>Посильное движение.<br />Больше внимания к себе.</p>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span id="crumb">Сегодня</span>
+        <div class="header-right">
+          <span id="syncstate" role="status" aria-live="polite"
+            >Проверяем аккаунт…</span
+          ><button id="checkin" class="button small" disabled>
+            ＋ Как я сегодня
+          </button>
+        </div>
+      </header>
+      <div id="content" tabindex="-1">
+        <section class="card">
+          <h1>Ваше личное пространство</h1>
+          <p>Проверяем аккаунт перед загрузкой журнала.</p>
+        </section>
+      </div>
+      <footer>Stride · В своём ритме <span id="date"></span></footer>
+    </main>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <form id="modalform"></form>
+    </dialog>
+    <button id="undo" data-action="undo" class="button undo" hidden>
+      Отменить удаление
+    </button>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="exercises.js" defer></script>
+    <script src="training.js" defer></script>
+    <script src="illustrations.js" defer></script>
+    <script src="core.js" defer></script>
+    <script src="store.js" defer></script>
+    <script src="sync.js" defer></script>
+    <script src="recipes.js" defer></script>
+    <script src="vault.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

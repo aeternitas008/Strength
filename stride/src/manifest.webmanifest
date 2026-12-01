@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Stride · в своём ритме",
+  "short_name": "Stride",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "ru",
+  "background_color": "#f8f9f5",
+  "theme_color": "#35634c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
